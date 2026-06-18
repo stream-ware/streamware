@@ -1,0 +1,73 @@
+# Streamware Workflow Configuration
+# Simple YAML-based DSL for video analysis pipelines
+
+# =============================================================================
+# PRESETS - One-line configurations for common use cases
+# =============================================================================
+preset: track_person  # Options: track_person, security, describe, count, fast
+
+# Or define custom workflow:
+# =============================================================================
+# PIPELINE - Steps to execute (in order)
+# =============================================================================
+pipeline:
+  # Step 1: Capture frames from video source
+  - capture:
+      source: ${RTSP_URL}       # Environment variable or direct URL
+      fps: 1.0                   # Frames per second
+      buffer: 3                  # Frame buffer size
+
+  # Step 2: Motion detection (gate for next steps)
+  - motion:
+      threshold: 500             # Minimum pixels changed
+      skip_if: no_motion         # Skip next steps if no motion
+
+  # Step 3: Object detection with YOLO
+  - detect:
+      model: yolov8n             # YOLO model
+      classes: [person]          # What to detect: person, car, dog, cat, etc.
+      confidence: 0.3            # Minimum confidence
+      skip_llm_above: 0.5        # Skip LLM if confidence >= this
+
+  # Step 4: Object tracking
+  - track:
+      method: bytetrack          # Tracking algorithm
+      reid: true                 # Re-identification enabled
+      output:
+        - position               # left, center, right
+        - direction              # entering, exiting, moving_left, etc.
+        - track_id               # Unique ID per object
+
+  # Step 5: LLM description (optional, skipped if YOLO confident)
+  - describe:
+      model: llava:7b            # Vision LLM
+      when: yolo_uncertain       # Only when YOLO confidence < threshold
+      cache_ttl: 30              # Cache descriptions per track_id
+
+  # Step 6: Output
+  - notify:
+      tts: true                  # Text-to-speech
+      tts_mode: diff             # Only speak on changes
+      log: yaml                  # Log format: yaml, json, csv
+
+# =============================================================================
+# TRIGGERS - Actions on specific events
+# =============================================================================
+triggers:
+  person_entered:
+    say: "Person entering from {direction}"
+  
+  person_left:
+    say: "Person left the frame"
+  
+  person_moving:
+    say: "Person moving {direction}"
+
+# =============================================================================
+# SHORTCUTS - Simple one-line presets
+# =============================================================================
+# preset: track_person   → YOLO + ByteTrack, no LLM, ~2 FPS
+# preset: security       → YOLO + LLM verification, ~1 FPS
+# preset: describe       → Full LLM descriptions, ~0.2 FPS
+# preset: count          → Count objects only, ~1 FPS
+# preset: fast           → YOLO only, ~5 FPS

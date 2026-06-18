@@ -1,0 +1,141 @@
+object,category,can_move,yolo_available,yolo_time_ms,yolo_accuracy,hog_available,hog_time_ms,hog_accuracy,motion_time_ms,motion_accuracy,llm_fast_time_ms,llm_fast_accuracy,llm_accurate_time_ms,llm_accurate_accuracy,reid_available,reid_time_ms,reid_accuracy,best_tool,best_time_ms,best_accuracy,priority
+person,person,yes,yes,15,92%,yes,50,78%,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,1
+ant,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+bear,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+bee,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+bird,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+blue jay,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+butterfly,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+canary,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+cardinal,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+cat,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+chinchilla,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+chipmunk,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+cockroach,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+cow,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+crow,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+deer,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+dog,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+eagle,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+elephant,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+ferret,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+fish,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+fly,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+fox,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+frog,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+giraffe,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+goldfish,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+guinea pig,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+hamster,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+hawk,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+hedgehog,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+horse,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+lizard,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+mosquito,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+mouse (animal),animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+opossum,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+owl,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+parrot,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+pigeon,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+rabbit,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+raccoon,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+rat,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+robin,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+sheep,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+skunk,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+snake,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+sparrow,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+spider,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+squirrel,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+teddy bear,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+turtle,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+wasp,animal,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,2
+zebra,animal,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,2
+ATV,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+RV,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+airplane,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+ambulance,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+bicycle,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+boat,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+bus,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+canoe,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+car,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+delivery van,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+drone,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+fire truck,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+forklift,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+garbage truck,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+golf cart,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+jet ski,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+kayak,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+motorcycle,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+police car,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+sailboat,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+scooter,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+shopping cart,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+skateboard,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+skis,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+snowboard,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+snowmobile,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+stroller,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+surfboard,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+tractor,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+train,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+truck,vehicle,yes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,YOLO,15,92%,3
+wheelchair,vehicle,yes,no,-,-,no,-,-,5,55%,500,82%,4000,95%,yes,25,80%,LLM_fast,500,82%,3
+apple,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+backpack,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+banana,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+baseball bat,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+baseball glove,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+bed,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+bench,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+book,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+bottle,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+bowl,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+broccoli,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+cake,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+carrot,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+cell phone,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+chair,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+clock,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+couch,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+cup,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+dining table,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+donut,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+fire hydrant,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+fork,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+frisbee,object,sometimes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+hair drier,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+handbag,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+hot dog,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+keyboard,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+kite,object,sometimes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+knife,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+laptop,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+microwave,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+mouse,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+orange,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+oven,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+parking meter,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+pizza,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+potted plant,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+refrigerator,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+remote,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+sandwich,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+scissors,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+sink,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+spoon,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+sports ball,object,sometimes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+stop sign,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+suitcase,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+tennis racket,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+tie,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+toaster,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+toilet,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+toothbrush,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+traffic light,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+tv,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+umbrella,object,sometimes,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+vase,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
+wine glass,object,no,yes,15,92%,no,-,-,5,55%,500,82%,4000,95%,no,-,-,YOLO,15,92%,4
