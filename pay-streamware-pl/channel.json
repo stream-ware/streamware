@@ -1,0 +1,21 @@
+{
+  "schema": "prototypowanie.pay-channels/v1",
+  "channel_id": "pay-streamware-pl",
+  "domain": "pay.streamware.pl",
+  "parent_domain": "streamware.pl",
+  "source_repository": "stream-ware/streamware",
+  "billing_model": [
+    "subscription",
+    "one_time"
+  ],
+  "gateway": {
+    "mode": "geo-routed-upstream",
+    "router_api_url": "https://api.prototypowanie.pl",
+    "default_entity": "prototypowanie.pl",
+    "hmac_headers": [
+      "X-Channel-Id",
+      "X-Router-Timestamp",
+      "X-Router-Signature"
+    ]
+  }
+}
